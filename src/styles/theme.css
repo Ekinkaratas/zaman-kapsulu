@@ -1,0 +1,19 @@
+body {
+  background-color: #f4f5f7;
+}
+
+.navbar-brand {
+  font-weight: 600;
+}
+
+.capsule-message {
+  white-space: pre-line;
+  line-height: 1.7;
+}
+
+.line-clamp-3 {
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
